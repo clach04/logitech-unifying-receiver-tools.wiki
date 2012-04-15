@@ -2,6 +2,8 @@
 
 Not much to see yet, for now check out [[ExternalResources]]
 
+{{unifying_logo.png|loge image}}
+
 === Wiki features ===
 
 This wiki uses the [[http://www.wikicreole.org/|Creole]] syntax, and is fully compatible with the 1.0 specification.
