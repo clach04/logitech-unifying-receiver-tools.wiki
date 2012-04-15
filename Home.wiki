@@ -1,6 +1,6 @@
 == Welcome ==
 
-Not much to see yet, for now check out ExternalResources
+Not much to see yet, for now check out [[ExternalResources]]
 
 === Wiki features ===
 
