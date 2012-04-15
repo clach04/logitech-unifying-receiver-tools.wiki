@@ -1,0 +1,16 @@
+
+C version (and tips)
+
+http://tycho.ws/blog/2011/12/logitech-unifying-receiver
+
+Original linux thread:
+http://groups.google.com/group/linux.kernel/msg/36c53d79832fc3f5 https://lkml.org/lkml/2011/9/22/367
+
+Also see full thread and explanation by Benjamin Tissoires http://groups.google.com/group/linux.kernel/browse_thread/thread/cd84bac9d748f325/36c53d79832fc3f5 
+
+
+Python
+
+http://tequals0.wordpress.com/2011/11/01/reverse-engineering-logitech-unifying-usb-protocol/
+http://tequals0.wordpress.com/downloads/
+https://github.com/AveryLouie/BlogDocs
