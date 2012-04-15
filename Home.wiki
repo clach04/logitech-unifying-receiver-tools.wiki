@@ -2,7 +2,10 @@
 
 Not much to see yet, for now check out [[ExternalResources]]
 
-{{unifying_logo.png|loge image}}
+{{unifying_logo.png|logo image}}
+
+Got one of these?
+{{unifying_receiver.jpg|receiver image}}
 
 === Wiki features ===
 
