@@ -13,3 +13,8 @@ There are currently 3 tools:
 
 
 Also see https://lekensteyn.nl/logitech-unifying.html for a more complete analysis of the protocol and a robust (but Linux only) tool ltunify.
+
+Reverse engineering USB device protocol resources:
+
+ * http://www.youtube.com/watch?v=jMf55KVDPaE
+ * Also see https://lekensteyn.nl/logitech-unifying.html on using usbmon and qemu from Linux to host a Windows VM
