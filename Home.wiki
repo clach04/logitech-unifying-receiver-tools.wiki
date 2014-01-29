@@ -12,4 +12,4 @@ There are currently 3 tools:
  * Python tool for pairing, Linux only but could be made portable. NOTE currently does odd things with HID
 
 
-Also see https://lekensteyn.nl/logitech-unifying.html for a more complete analysis of the protocol.
+Also see https://lekensteyn.nl/logitech-unifying.html for a more complete analysis of the protocol and a more complete (but Linux only) tool ltunify.
