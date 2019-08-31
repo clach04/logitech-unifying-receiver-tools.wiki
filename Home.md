@@ -2,7 +2,7 @@
 
 == Got one of these? ==
 
-{{unifying_receiver.jpg|receiver image}}
+![receiver image](unifying_receiver.jpg
 
 Check out [[ExternalResources]] for information on where the tools came from
 
