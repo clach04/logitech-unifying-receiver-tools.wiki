@@ -1,4 +1,4 @@
-{{unifying_logo.png|logo image}}
+![logo image](unifying_logo.png)
 
 == Got one of these? ==
 
