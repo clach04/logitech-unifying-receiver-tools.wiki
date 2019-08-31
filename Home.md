@@ -1,6 +1,6 @@
 ![logo image](unifying_logo.png)
 
-== Got one of these? ==
+## Got one of these?
 
 ![receiver image](unifying_receiver.jpg)
 
